@@ -12,7 +12,7 @@ This setting is only used by the [reindex](/reference/reindex.md) action.
 
 ## Manual index selection [_manual_index_selection]
 
-The `request_body` option is the heart of the reindex action. In here, using YAML syntax, you recreate the body sent to Elasticsearch as described in [the official documentation](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-reindex).  You can manually select indices as with this example:
+The `request_body` option is the heart of the reindex action. In here, using YAML syntax, you recreate the body sent to Elasticsearch as described in [the official documentation](https://www.elastic.co/docs/api/elasticsearch/operation/operation-reindex).  You can manually select indices as with this example:
 
 ```yaml
 actions:
@@ -281,7 +281,7 @@ Nearly all scenarios supported by the reindex API are supported in the request_b
 * Versioning
 * Reindexing operation type (for example, create-only)
 
-Read more about these options in the [Reindex API documentation](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-reindex).
+Read more about these options in the [Reindex API documentation](https://www.elastic.co/docs/api/elasticsearch/operation/operation-reindex).
 
 Notable exceptions include:
 

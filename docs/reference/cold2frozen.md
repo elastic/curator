@@ -32,7 +32,7 @@ This action migrates the selected non-ILM indices from the cold tier to the froz
 
 Settings that should be added to the index when it is mounted. This should be a YAML dictionary containing anything under what would normally appear in `settings`.
 
-See [Mount a snapshot](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-searchable-snapshots-mount)
+See [Mount a snapshot](https://www.elastic.co/docs/api/elasticsearch/operation/operation-searchable-snapshots-mount)
 
 ```yaml
 action: cold2frozen
@@ -59,7 +59,7 @@ If unset, the default behavior is to ensure that the `_tier_preference` is `data
 
 This should be a YAML list of index settings the migrated index should ignore after mount.
 
-See [Mount a snapshot](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-searchable-snapshots-mount)
+See [Mount a snapshot](https://www.elastic.co/docs/api/elasticsearch/operation/operation-searchable-snapshots-mount)
 
 ```yaml
 action: cold2frozen
