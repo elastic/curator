@@ -44,7 +44,7 @@ Empty values and commented lines will result in the default value, if any, being
 ::::
 
 
-Shrinking an index is a good way to reduce the total shard count in your cluster. [Several conditions need to be met](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-shrink) in order for index shrinking to take place:
+Shrinking an index is a good way to reduce the total shard count in your cluster. [Several conditions need to be met](https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-shrink) in order for index shrinking to take place:
 
 * The index must be marked as read-only
 * A (primary or replica) copy of every shard in the index must be relocated to the same node

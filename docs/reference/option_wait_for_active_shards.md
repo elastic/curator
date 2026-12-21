@@ -14,7 +14,7 @@ This setting determines the number of shard copies that must be active before th
 
 Set to `all` for all shard copies, otherwise set to any non-negative value less than or equal to the total number of copies for the shard (number of replicas + 1).
 
-Read [the Elasticsearch documentation](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-create) for more information.
+Read [the Elasticsearch documentation](https://www.elastic.co/docs/api/elasticsearch/operation/operation-create) for more information.
 
 ## Reindex [_reindex]
 

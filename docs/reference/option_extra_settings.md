@@ -113,7 +113,7 @@ options:
 See the [shrink action](/reference/shrink.md).
 
 ::::{note}
-[Only `settings` and `aliases` are acceptable](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-shrink) when used in [shrink](/reference/shrink.md).
+[Only `settings` and `aliases` are acceptable](https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-shrink) when used in [shrink](/reference/shrink.md).
 ::::
 
 
